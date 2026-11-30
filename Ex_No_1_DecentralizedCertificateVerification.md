@@ -39,5 +39,9 @@ High-Level Overview:
 ● Enables quick verification by employers or other institutions.
 ● Shows how blockchain can be used in education and credential verification.
 ```
+
+<img width="1902" height="1077" alt="image" src="https://github.com/user-attachments/assets/a131b005-a29b-4f59-8cc4-1738ab567b8c" />
+
 # Result:
 
+Thus, the certificate verification has been successfully done using rmix ide.
